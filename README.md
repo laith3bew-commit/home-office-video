@@ -1,6 +1,7 @@
-# Home Office – Erklärvideo
+# Home Office – Videos
 
-Web-Fassung des Erklärvideos (1080p, H.264/AAC) für die Home-Office-Verkaufsseite, ausgeliefert über GitHub Pages.
+Web-Fassungen der Videos für die Home-Office-Verkaufsseite, ausgeliefert über GitHub Pages.
 
-- Video: `home-office-erklaervideo.mp4`
-- Poster: `erklaervideo-poster.webp`
+- Erklärvideo: `home-office-erklaervideo.mp4` (Poster `erklaervideo-poster.webp`)
+- 3D-Büro live: `buero-live.mp4` (Poster `buero-live-poster.webp`)
+- Reel „Müde & Munter“: `muede-und-munter.mp4`
